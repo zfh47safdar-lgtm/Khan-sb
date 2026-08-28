@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071a3d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="description" content="Mr Zealous - Offline Double Wicket Cricket Tournament App">
+  <title>Mr Zealous</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar"><div><div class="brand">Mr Zealous</div><div class="tagline">Double Wicket • Tournament Scoring</div></div><button id="installBtn" class="icon-btn hidden" title="Install app">＋ Install</button></header>
+    <main>
+      <section id="homeView" class="view active"><div class="hero card"><div><span class="eyebrow">OFFLINE-FIRST CRICKET</span><h1>Run your tournament<br><span>without internet.</span></h1><p>Unlimited groups, teams and matches. Every tournament is stored on this device.</p></div><div class="hero-actions"><button class="primary" data-action="new-group">＋ New Group</button><button class="secondary" data-action="share-app">↗ Share App Link</button></div></div>
+      <div class="stats-grid"><div class="stat card"><b id="groupCount">0</b><span>Groups</span></div><div class="stat card"><b id="teamCount">0</b><span>Teams</span></div><div class="stat card"><b id="matchCount">0</b><span>Matches</span></div><div class="stat card"><b id="completedCount">0</b><span>Completed</span></div></div>
+      <div class="section-head"><div><h2>Your Groups</h2><p>Open a group to manage teams, matches and points.</p></div></div><div id="groupList" class="cards-list"></div></section>
+      <section id="groupView" class="view"><div id="groupHeader"></div><div class="tabs"><button class="tab active" data-tab="teams">Teams</button><button class="tab" data-tab="matches">Matches</button><button class="tab" data-tab="points">Points Table</button><button class="tab" data-tab="leaders">Leaders</button></div><div id="groupContent"></div></section>
+      <section id="matchView" class="view"><div id="matchContent"></div></section>
+    </main>
+    <div id="modalRoot"></div><div id="toast" class="toast"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
